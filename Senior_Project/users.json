@@ -1,0 +1,15 @@
+{
+    "admin": {
+        "password": "12345",
+        "hint": "Default admin password"
+    },
+    "new_user1": {
+        "password": "seniorproject",
+        "hint": "final year "
+    },
+    "new_user2": {
+        "password": "User2_p@ssword",
+        "hint": "",
+        "require_password_change": false
+    }
+}
